@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>LumaLeaf</title>
+  <rect width="512" height="512" fill="#202125"/>
+  <g transform="translate(75 77) scale(3.62)">
+    <path fill="#ff7647" d="M6 18C21 18 34 22 44 31C32 45 27 63 30 80C12 68 6 48 6 18Z"/>
+    <path fill="#ff7647" d="M37 86C31 49 50 17 94 6C95 53 82 83 44 93L76 31Z"/>
+    <path fill="#ffad79" d="M37 86L76 31C67 57 58 77 44 93Z"/>
+  </g>
+</svg>

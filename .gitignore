@@ -1,0 +1,13 @@
+.dart_tool/
+.packages
+build/
+*.iml
+.idea/
+pubspec.lock
+*.log
+
+.agent/
+AGENTS.md
+.flutter-plugins-dependencies
+__pycache__/
+*.bundle
